@@ -1,5 +1,5 @@
 //Program to define Service class for DML operation on student table
-package com.tns.daytwentytwo.v1.usingpreparedstatement;
+package com.tnsif.daytwentytwo.v1.usingpreparedstatement;
 
 import java.sql.Connection;
 import java.sql.PreparedStatement;

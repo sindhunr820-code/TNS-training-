@@ -1,5 +1,5 @@
 //Program to demonstrate Callable Statement Interface
-package com.tns.daytwentytwo.callablestatementinterface;
+package com.tnsif.daytwentytwo.callablestatementinterface;
 
 import java.sql.CallableStatement;
 import java.sql.Connection;

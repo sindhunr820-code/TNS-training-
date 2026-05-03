@@ -1,5 +1,5 @@
 //Program to demonstrate Database Configuration
-package com.tns.daytwentytwo.callablestatementinterface;
+package com.tnsif.daytwentytwo.callablestatementinterface;
 
 import java.io.FileInputStream;
 import java.io.FileNotFoundException;

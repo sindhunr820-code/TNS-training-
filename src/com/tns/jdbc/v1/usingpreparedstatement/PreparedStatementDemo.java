@@ -1,5 +1,5 @@
 //Program to demonstrate PreparedStatement 
-package com.tns.daytwentytwo.v1.usingpreparedstatement;
+package com.tnsif.daytwentytwo.v1.usingpreparedstatement;
 
 import java.sql.SQLException;
 import java.util.Scanner;

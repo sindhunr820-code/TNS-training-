@@ -1,5 +1,5 @@
 //Program to demonstrate PreparedStatement Interface
-package com.tns.daytwentytwo.preparedstatementinterface;
+package com.tnsif.daytwentytwo.preparedstatementinterface;
 
 
 

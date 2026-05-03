@@ -1,5 +1,5 @@
 //Program to define student service class using stored procedure and functions
-package com.tns.daytwentytwo.v1.storedproceduresfunctions;
+package com.tnsif.daytwentytwo.v1.storedproceduresfunctions;
 
 import java.sql.CallableStatement;
 import java.sql.Connection;
@@ -8,7 +8,7 @@ import java.sql.SQLException;
 import java.sql.Statement;
 import java.sql.Types;
 
-import com.tns.daytwentytwo.v1.usingpreparedstatement.DBUtil;
+import com.tnsif.daytwentytwo.v1.usingpreparedstatement.DBUtil;
 
 
 

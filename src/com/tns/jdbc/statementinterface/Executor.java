@@ -1,5 +1,5 @@
 //Program to demonstrate Statement Interface
-package com.tns.daytwentytwo.statementinterface;
+package com.tnsif.daytwentytwo.statementinterface;
 
 import java.sql.Connection;
 import java.sql.DriverManager;

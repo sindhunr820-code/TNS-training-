@@ -1,5 +1,5 @@
 //Program to demonstrate Statement Interface
-package com.tns.daytwentytwo.statementinterface;
+package com.tnsif.daytwentytwo.statementinterface;
 
 import java.sql.Connection;
 import java.sql.DriverManager;
@@ -9,7 +9,7 @@ import java.sql.SQLException;
 import java.sql.Statement;
 import java.util.Scanner;
 
-import com.mysql.cj.jdbc.result.ResultSetMetaData;
+import java.sql.ResultSetMetaData;
 
 public class StatementInterfaceDemo {
 	static Connection cn;

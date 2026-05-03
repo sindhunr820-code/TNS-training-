@@ -1,5 +1,5 @@
 //Program to demonstrate stored procedure and functions
-package com.tns.daytwentytwo.v1.storedproceduresfunctions;
+package com.tnsif.daytwentytwo.v1.storedproceduresfunctions;
 
 import java.sql.SQLException;
 

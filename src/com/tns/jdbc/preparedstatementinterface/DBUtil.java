@@ -1,5 +1,5 @@
 //Program to demonstrate Database Settings 
-package com.tns.daytwentytwo.preparedstatementinterface;
+package com.tnsif.daytwentytwo.preparedstatementinterface;
 
 import java.sql.Connection;
 import java.sql.DriverManager;
@@ -7,10 +7,10 @@ import java.sql.SQLException;
 import java.util.Properties;
 
 public class DBUtil {
-	private static final String DB_DRIVER_CLASS = "com.mysql.cj.jdbc.Driver";
-	private static final String DB_USERNAME = "root";
-	private static final String DB_PASSWORD = "alpana@123";
-	private static final String DB_URL = "jdbc:mysql://localhost:3306/test";
+	private static final String DB_DRIVER_CLASS = "org.postgresql.Driver";
+	private static final String DB_USERNAME = "postgres";
+	private static final String DB_PASSWORD = "postgres";
+	private static final String DB_URL = "jdbc:postgresql://localhost:5432/test";
 
 	private static Connection con = null;
 	private static Properties properties = null;

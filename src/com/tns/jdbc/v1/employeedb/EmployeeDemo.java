@@ -1,5 +1,5 @@
 //Program to demonstrate scrollable and updatable resultset
-package com.tns.daytwentytwo.v1.employeedb;
+package com.tnsif.daytwentytwo.v1.employeedb;
 
 import java.sql.SQLException;
 
